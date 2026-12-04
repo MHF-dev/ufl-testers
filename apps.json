@@ -120,14 +120,14 @@
       "packageName": "com.ummahfirstlabs.arbi",
       "description": "বাংলাভাষীদের জন্য ১২০ দিনে আরবিতে কথা বলা শেখার ফ্রি, অফলাইন Android অ্যাপ।",
       "icon": "https://lh3.googleusercontent.com/pcsb/AEecphY7xvD9Iq1XysuuWsbv1FQGxUViuLqawvHYdaBAratMMHiFnZz12ZM183gZuwMlWc0QbincpI4iUDwZ3F3eHP_cS5IaZg",
-      "status": "upcoming"
+      "status": "testing"
     },
         {
       "name": "মজার আলিফ অ A: ৩ ভাষা শিখি",
       "packageName": "com.ummahfirstlabs.kidslearning",
       "description": "৪ থেকে ১২ বছরের বাচ্চারা খেলতে খেলতে শিখবে মজার আলিফ অ A, ৩ ভাষা।",
       "icon": "https://lh3.googleusercontent.com/pcsb/AEecphZU1FrPTdYZWzrN-fRFxWBN8Gvb-0Hwo-o532xxwdDIzMIn0COVdlA0yeO-HI8pIkL4fcAenHvXcZ4yFpP7HRAU4y37_PU",
-      "status": "upcoming"
+      "status": "testing"
     }
     
   ]
