@@ -128,6 +128,13 @@
       "description": "৪ থেকে ১২ বছরের বাচ্চারা খেলতে খেলতে শিখবে মজার আলিফ অ A, ৩ ভাষা।",
       "icon": "https://lh3.googleusercontent.com/pcsb/AEecphZU1FrPTdYZWzrN-fRFxWBN8Gvb-0Hwo-o532xxwdDIzMIn0COVdlA0yeO-HI8pIkL4fcAenHvXcZ4yFpP7HRAU4y37_PU",
       "status": "testing"
+    },
+        {
+      "name": "৪০ হাদিস | 40 Hadith",
+      "packageName": "com.ummahfirstlabs.fortyhadith",
+      "description": "",
+      "icon": "https://lh3.googleusercontent.com/A2StAezRiS_btZ-Hp-6wMhOzWrng1Hybym3MvZptGVe9-MSSE7leM-oyuRlo1F1X9DXlS32NbkvaD8OL-Uow",
+      "status": "testing"
     }
     
   ]
